@@ -1,0 +1,340 @@
+{
+  "sources42": [
+    {
+      "file": "01-为什么一张转牌的变化，从89打转牌？_笔记.pdf",
+      "type": "pdf",
+      "pages": 13,
+      "member_course": 72,
+      "merged": "补充KT4转牌叠T时AK的过牌与少数听牌继续条件"
+    },
+    {
+      "file": "02-这个系列详解poker 10大数据，先来聊聊入池率和加注频率_笔记.pdf",
+      "type": "pdf",
+      "pages": 10,
+      "member_course": 68,
+      "merged": "线上数据转为朋友的松紧与主动性观察，不恢复HUD表"
+    },
+    {
+      "file": "03-一张A的花色，直接影响河牌要不要诈唬的决定_笔记.pdf",
+      "type": "pdf",
+      "pages": 8,
+      "member_course": 71,
+      "merged": "A7o、A6o的牌面与花色冲突交叉标记，不伪造修正"
+    },
+    {
+      "file": "04-理解这10个线上数据，把对手分析的明明白白_笔记.pdf",
+      "type": "pdf",
+      "pages": 10,
+      "member_course": 70,
+      "merged": "频率按对手位置和机会分别观察，删除线上数值表"
+    },
+    {
+      "file": "05-如何通过摊牌率和摊牌胜率(WTSD和WSD)做正确决定，彻底剥削对手_笔记.pdf",
+      "type": "pdf",
+      "pages": 8,
+      "member_course": 69,
+      "merged": "保留T9两对按对手类型跟弃及AK的支付习惯"
+    },
+    {
+      "file": "06-Solver教你翻牌中了3条怎么玩？.docx",
+      "type": "docx",
+      "pages": null,
+      "member_course": 67,
+      "merged": "DOCX补A7与K7阻挡支付、87s/76s慢打及三条范围"
+    },
+    {
+      "file": "07-不同情况下哪些手牌是最好的诈唬组合？_笔记.pdf",
+      "type": "pdf",
+      "pages": 18,
+      "member_course": 66,
+      "merged": "补K8o题完整牌面和AT6牌面，90无效记法继续标注"
+    },
+    {
+      "file": "08-以65同花分析面对3bet，翻牌checkraise，转牌领打，河牌偷各种_笔记.pdf",
+      "type": "pdf",
+      "pages": 8,
+      "member_course": 65,
+      "merged": "65s既有逐街内容合并；河牌仍缺失不填造"
+    },
+    {
+      "file": "09-如何对付cbet频率超高的对手？是做对的事，还是把事做对？_笔记.pdf",
+      "type": "pdf",
+      "pages": 7,
+      "member_course": 64,
+      "merged": "高频cbet调整并入认识朋友，避免多人范围过度偏离"
+    },
+    {
+      "file": "10-同花连张的可玩性，可能性，JTs翻牌前后的打法_笔记.pdf",
+      "type": "pdf",
+      "pages": 10,
+      "member_course": 63,
+      "merged": "补JTs在A♠Q♠3♦、973彩虹、A22的合法牌面和盲位策略"
+    },
+    {
+      "file": "11-翻牌前open尺度问题，详聊2种完全对立的思路，哪种更适合你？_笔记.pdf",
+      "type": "pdf",
+      "pages": 7,
+      "member_course": 62,
+      "merged": "open尺度与范围的两种逻辑合并，不重复建分支"
+    },
+    {
+      "file": "12-与极化范围相对，融合范围是什么？_笔记.pdf",
+      "type": "pdf",
+      "pages": 8,
+      "member_course": 61,
+      "merged": "AJo融合价值例及短筹码再加注范围并入现有节点"
+    },
+    {
+      "file": "13-会员翻牌前问卷(第二期) 解答, 这回的10道题可没那么容易了_笔记.pdf",
+      "type": "pdf",
+      "pages": 10,
+      "member_course": 60,
+      "merged": "第二期问卷手牌与前提合并，不复制答案表"
+    },
+    {
+      "file": "14-如果阻挡注很容易被高手识破，那么在阻挡注里混合强牌来平衡，让诈唬的对手撞钢板_笔记.pdf",
+      "type": "pdf",
+      "pages": 7,
+      "member_course": 59,
+      "merged": "阻挡注和强牌小注的自然平衡；QT边缘摊牌例合并"
+    },
+    {
+      "file": "15-除了微观的技术层面，宏观上解决诈唬难题才是更基础的_笔记.pdf",
+      "type": "pdf",
+      "pages": 8,
+      "member_course": 58,
+      "merged": "诈唬恐惧与金额压力并入纪律，不恢复面子证明型诈唬"
+    },
+    {
+      "file": "16-从AX同花到拿价值，到胜率认知，从宏观和三条街角度分析_笔记.pdf",
+      "type": "pdf",
+      "pages": 8,
+      "member_course": 57,
+      "merged": "小Ax顶对的价值上限与三街视角合并"
+    },
+    {
+      "file": "17-10道题：翻牌前打法_笔记.pdf",
+      "type": "pdf",
+      "pages": 11,
+      "member_course": 56,
+      "merged": "十题条件交叉核对，AQs、A5s、ATs、K7o节点合并"
+    },
+    {
+      "file": "18-3bet后如何选择cbet时机？听顺卡顺要不要cbet？如何平衡？_笔记.pdf",
+      "type": "pdf",
+      "pages": 12,
+      "member_course": 55,
+      "merged": "QT现成顶对与QJ听顺的不同处理，公共牌缺失继续注明"
+    },
+    {
+      "file": "19-单张成顺单张成花的牌面，玩法核心是什么？如何拿满价值？_笔记.pdf",
+      "type": "pdf",
+      "pages": 9,
+      "member_course": 54,
+      "merged": "AT与KT的升级空间、单张成顺控池；Qx绝对下注仍存疑"
+    },
+    {
+      "file": "20-听花失败要不要诈唬，适不适合诈唬，什么时候诈唬？这个问题困扰了多少人？_笔记.pdf",
+      "type": "pdf",
+      "pages": 8,
+      "member_course": 53,
+      "merged": "Q7s、T7s花色矛盾仍存在，只保留行动线比较"
+    },
+    {
+      "file": "21-知道了阻挡牌，那你知道什么是【非】阻挡牌吗？如何利用非阻挡牌做诈唬，抓鸡_笔记.pdf",
+      "type": "pdf",
+      "pages": 5,
+      "member_course": 52,
+      "merged": "补QT非阻挡诈唬、TT抓诈完整点数、Q9对94、A95暗三比较"
+    },
+    {
+      "file": "22-擅用阻挡牌是poker技术的体现，同时理解阻挡牌4种妙用和危险之处_笔记.pdf",
+      "type": "pdf",
+      "pages": 9,
+      "member_course": 51,
+      "merged": "阻挡牌四种用途合并，保留低频与对手范围条件"
+    },
+    {
+      "file": "23-到底什么是最低防守频率，为什么总有人拿MDF装逼，今天就说清楚_笔记.pdf",
+      "type": "pdf",
+      "pages": 9,
+      "member_course": 50,
+      "merged": "99不同牌面防守、Q7o和72o的纪律合并，不恢复MDF表"
+    },
+    {
+      "file": "24-面对满池下注，如何数手牌组合，还有套池对于实际决定的影响_笔记.pdf",
+      "type": "pdf",
+      "pages": 9,
+      "member_course": 49,
+      "merged": "88完整牌局与河牌1100后剩1200的套池条件补全"
+    },
+    {
+      "file": "25-聊聊我最不爱说的资金管理，和一些锦标赛宏观Tips_笔记.pdf",
+      "type": "pdf",
+      "pages": 4,
+      "member_course": 48,
+      "merged": "资金承受力与休息合并，去掉固定资金倍数和升级表"
+    },
+    {
+      "file": "26-组合听牌主要有哪4点优势？应该怎么玩？不同情况不同对待_笔记.pdf",
+      "type": "pdf",
+      "pages": 14,
+      "member_course": 47,
+      "merged": "补QJs、89s、97s组合听牌例与小同花压制风险"
+    },
+    {
+      "file": "27-多少人拿到口袋9只为了中暗三条？其实99有更高更深层对poker整体的影响_笔记.pdf",
+      "type": "pdf",
+      "pages": 10,
+      "member_course": 46,
+      "merged": "99位置、牌面、set快慢打合并，避免无条件跟3bet"
+    },
+    {
+      "file": "28-几个基本道理，明白A high什么时候完全不该跟注，什么时候可以考虑抓鸡_笔记.pdf",
+      "type": "pdf",
+      "pages": 8,
+      "member_course": 45,
+      "merged": "补AJs在T74-T-2的A高抓诈，区别弱对子薄价值"
+    },
+    {
+      "file": "29-再聊诈唬，翻牌cbet诈唬，checkraise诈唬，转牌持续下注，河牌诈唬频率_笔记.pdf",
+      "type": "pdf",
+      "pages": 10,
+      "member_course": 44,
+      "merged": "入池与诈唬频率、三街计划合并，不复制满池频率表"
+    },
+    {
+      "file": "30-冷跟注的好坏，什么情况下可以冷跟注？一桌对手，我到底该跟谁打？_笔记.pdf",
+      "type": "pdf",
+      "pages": 8,
+      "member_course": 43,
+      "merged": "补KJo与JTs按盲位挤压习惯冷跟；解释overcall"
+    },
+    {
+      "file": "31-给常打小额现金局的朋友，4点超实用建议_笔记.pdf",
+      "type": "pdf",
+      "pages": 9,
+      "member_course": 42,
+      "merged": "KQo、67o、78s、Q8o四个现金例合并，范围条件保留"
+    },
+    {
+      "file": "32-公认最难手牌JJ，为什么难玩？都有哪些常见误区，如何正确使用？_笔记.pdf",
+      "type": "pdf",
+      "pages": 7,
+      "member_course": 41,
+      "merged": "JJ已有具体例合并，不新增重复JJ分支"
+    },
+    {
+      "file": "33-再聊cbet尺度，河牌下注尺度问题_笔记.pdf",
+      "type": "pdf",
+      "pages": 10,
+      "member_course": 40,
+      "merged": "更正QTs在J98成坚果顺子的三街尺度规划；TT误记不沿用"
+    },
+    {
+      "file": "34-聊一聊poker中的宏观问题｜为什么打牌｜资金管理｜情绪管理等等_笔记.pdf",
+      "type": "pdf",
+      "pages": 6,
+      "member_course": 39,
+      "merged": "打牌目的、情绪和休息合并，不恢复职业分支"
+    },
+    {
+      "file": "35-KQ是一手每个人打法很不一样的牌，有些人过于被动，有些人特别粘，统一整理一下_笔记.pdf",
+      "type": "pdf",
+      "pages": 8,
+      "member_course": 38,
+      "merged": "KQs、KQo完整节点合并，绝对频率按朋友实际范围收敛"
+    },
+    {
+      "file": "36-小盲位为什么就那么难打？5个小盲需要了解的策略和容易犯的问题_笔记.pdf",
+      "type": "pdf",
+      "pages": 10,
+      "member_course": 37,
+      "merged": "补Q9o、JTo小盲弃牌和donk；KJs面对不同位置条件"
+    },
+    {
+      "file": "37-AK 3bet4bet后，翻牌不中，到底怎么打？_笔记.pdf",
+      "type": "pdf",
+      "pages": 11,
+      "member_course": 36,
+      "merged": "AK各类翻后情境合并，不重复统计概率"
+    },
+    {
+      "file": "38-QQ全方位清晰战略定位，翻牌前策略，翻牌后不同牌面打法介绍_笔记.pdf",
+      "type": "pdf",
+      "pages": 8,
+      "member_course": 35,
+      "merged": "QQ深浅筹码及多人干湿面合并"
+    },
+    {
+      "file": "39-解答会员关于Limp和范围的问题，了解Board Coverage(牌面覆盖)_笔记.pdf",
+      "type": "pdf",
+      "pages": 7,
+      "member_course": 34,
+      "merged": "固定朋友局的牌面覆盖和不为平衡拿强牌limp"
+    },
+    {
+      "file": "40-深入研究转牌上【小注】的奥妙_笔记.pdf",
+      "type": "pdf",
+      "pages": 9,
+      "member_course": 33,
+      "merged": "AK两种位置的小注例合并；A♥K♠却称无黑桃的冲突不沿用"
+    },
+    {
+      "file": "41-回复会员手牌问题，深度聊聊什么情况下适合诈唬，诈唬的尺度问题_笔记.pdf",
+      "type": "pdf",
+      "pages": 8,
+      "member_course": 32,
+      "merged": "新增T9中等摊牌牌力不应满池同时追求价值和诈唬"
+    },
+    {
+      "file": "42-6个小时高质量顶级现金局，走马观花看热闹可不行，带着10个重点看比赛_笔记.pdf",
+      "type": "pdf",
+      "pages": 7,
+      "member_course": 31,
+      "merged": "复盘与比赛观察方法合并，资金与针对同一松玩家的教训"
+    }
+  ],
+  "added_paths": [
+    "Poker/翻前：先决定哪些牌入池/冷跟注",
+    "Poker/翻前：先决定哪些牌入池/朋友长期固定同桌",
+    "Poker/翻后：先判断牌力，再选行动/774与JJ5不能套同一频率",
+    "Poker/翻后：先判断牌力，再选行动/翻牌加注后，不必每次继续打转牌",
+    "Poker/下注：先想目的，再决定大小/已有中等摊牌价值的河牌",
+    "Poker/下注：先想目的，再决定大小/强牌混进小注，不靠随机挑几次装弱",
+    "Poker/下注：先想目的，再决定大小/过牌与小注都可能有代价",
+    "Poker/诈唬与抓诈：该争取，也该放弃/先定自己希望对手持有什么",
+    "Poker/诈唬与抓诈：该争取，也该放弃/组合听牌不等于已经是强成牌",
+    "Poker/认识朋友：按真实习惯调整/观察频率要区分机会",
+    "Poker/打牌纪律与简单复盘/固定朋友局的复盘",
+    "具体组合/A7o、A6o、AJo/A7o，CO对BTN的过牌加注案例",
+    "具体组合/A7o、A6o、AJo/AJs，BTN open，BB跟，翻牌T74两梅花，小cbet被跟，转牌T双方过，河牌2",
+    "具体组合/A7o、A6o、AJo/AJo，SB跟BTN open，翻牌T52两黑桃，面对1/3",
+    "具体组合/QTs/BTN对BB，852两黑桃，自己连续下注，转牌9、河牌3",
+    "具体组合/QTs/CO QTs open 3BB，SB跟，翻牌J98两黑桃，100BB有效筹码",
+    "具体组合/QTs/CO对BB与CO对BTN，持QT顶对的比较",
+    "具体组合/TT/HJ open、CO跟，公共牌K-J-4-6-9，含两黑桃两方片",
+    "具体组合/Q9/一对9的抓诈比较：公共牌J-9-5-6-2",
+    "具体组合/99/A95彩虹面，中暗三的99与顶暗三AA比较",
+    "具体组合/88/MP 88 open 12.5，BTN、SB跟，BB 3bet到55，多家跟入",
+    "具体组合/K系手牌/KJo",
+    "具体组合/JTs/CO open，自己BTN，大盲很松被动且愿意支付",
+    "具体组合/JTs/SB面对后位open",
+    "具体组合/JTs/具体翻牌比较",
+    "具体组合/JTs/无听牌、没对子、牌面又适合对手",
+    "具体组合/AJs、KJs、KTs/KJs在SB面对CO、BTN open",
+    "具体组合/AJs、KJs、KTs/KJs在SB面对紧UTG open",
+    "具体组合/Q、J及T系手牌/Q9o",
+    "具体组合/Q、J及T系手牌/JTo",
+    "具体组合/边缘牌与组合对比/A7、K7、87s、76s",
+    "具体组合/QQ/BTN open，BB跟，翻牌KT4小cbet被跟，转牌T",
+    "具体组合/AK/BTN open，BB跟，翻牌KT4小cbet被跟，转牌T",
+    "具体组合/边缘牌与组合对比/QJs、89s、97s",
+    "具体组合/K系手牌/K8o、Q8s",
+    "具体组合/65s/42-07补全问卷第九题的翻牌点数",
+    "具体组合/Q、J及T系手牌/T9（原文未标同花与否）",
+    "具体组合/边缘牌与组合对比/AT、KT"
+  ],
+  "nodes": 1753,
+  "output": "/Users/linqingling/Documents/poker/Poker_朋友局完整学习笔记_会员与42合并_v7.xmind"
+}
